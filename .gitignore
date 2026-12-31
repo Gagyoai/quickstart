@@ -1,0 +1,14 @@
+# Secrets & local environment files (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies & caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
